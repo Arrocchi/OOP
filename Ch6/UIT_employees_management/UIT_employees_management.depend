@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1778811325 source:d:\uit\coding\oop\assignments\ch6\uit_employees_management\main.cpp
+	"CBVC.h"
+
+1778811704 d:\uit\coding\oop\assignments\ch6\uit_employees_management\cbvc.h
+	<iostream>
+	<vector>
+	<string>
+
+1778811630 source:d:\uit\coding\oop\assignments\ch6\uit_employees_management\cbvc.cpp
+	"CBVC.h"
+	<iomanip>
+

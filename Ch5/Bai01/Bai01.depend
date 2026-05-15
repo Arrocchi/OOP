@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1776345894 source:d:\uit\coding\oop\assignments\ch5\bai01\main.cpp
+	"SoPhuc.h"
+
+1776345912 d:\uit\coding\oop\assignments\ch5\bai01\sophuc.h
+	<iostream>
+	<cmath>
+
+1776320900 source:d:\uit\coding\oop\assignments\ch5\bai01\sophuc.cpp
+	"SoPhuc.h"
+

@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1778810475 source:d:\uit\coding\oop\assignments\ch6\staffs_management\main.cpp
+	"Staff.h"
+
+1778810458 d:\uit\coding\oop\assignments\ch6\staffs_management\staff.h
+	<iostream>
+	<string>
+	<vector>
+
+1778810458 source:d:\uit\coding\oop\assignments\ch6\staffs_management\staff.cpp
+	"Staff.h"
+	<iomanip>
+

@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1776387642 source:d:\uit\coding\oop\assignments\ch4\bai04\main.cpp
+	<iostream>
+	"DaThuc.h"
+
+1776387493 d:\uit\coding\oop\assignments\ch4\bai04\dathuc.h
+	<vector>
+	<iostream>
+
+1776387550 source:d:\uit\coding\oop\assignments\ch4\bai04\dathuc.cpp
+	"DaThuc.h"
+	<cmath>
+

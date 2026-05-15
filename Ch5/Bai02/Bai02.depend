@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1740933562 source:d:\uit\coding\oop\assignments\ch5\bai02\main.cpp
+	<iostream>
+
+1776348288 source:d:\uit\coding\oop\assignments\ch5\bai02\dsphanso.cpp
+	"DSPhanSo.h"
+
+1776349654 source:d:\uit\coding\oop\assignments\ch5\bai02\phanso.cpp
+	"PhanSo.h"
+
+1776348686 d:\uit\coding\oop\assignments\ch5\bai02\phanso.h
+	<iostream>
+	<numeric>
+
+1776348288 d:\uit\coding\oop\assignments\ch5\bai02\dsphanso.h
+	"PhanSo.h"
+	<vector>
+	<algorithm>
+

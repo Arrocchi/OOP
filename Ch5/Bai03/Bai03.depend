@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1776389733 source:d:\uit\coding\oop\assignments\ch5\bai03\main.cpp
+	<iostream>
+	"DaThuc.h"
+
+1776388336 d:\uit\coding\oop\assignments\ch5\bai03\dathuc.h
+	<vector>
+	<iostream>
+

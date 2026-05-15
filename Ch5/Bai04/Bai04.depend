@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1776406192 source:d:\uit\coding\oop\assignments\ch5\bai04\matran.cpp
+	"MaTran.h"
+	<cstdlib>
+	<ctime>
+	<stdexcept>
+
+1776406192 d:\uit\coding\oop\assignments\ch5\bai04\matran.h
+	<iostream>
+	<vector>
+
+1776406360 source:d:\uit\coding\oop\assignments\ch5\bai04\main.cpp
+	"MaTran.h"
+

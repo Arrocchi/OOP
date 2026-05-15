@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1778683291 source:d:\uit\coding\oop\assignments\ch6\uit_students_management\main.cpp
+	"SinhVien.h"
+
+1778683291 source:d:\uit\coding\oop\assignments\ch6\uit_students_management\sinhvien.cpp
+	"SinhVien.h"
+
+1778681552 d:\uit\coding\oop\assignments\ch6\uit_students_management\sinhvien.h
+	<iostream>
+	<string>
+

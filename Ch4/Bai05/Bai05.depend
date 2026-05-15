@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1776266672 source:d:\uit\coding\oop\assignments\ch4\bai05\main.cpp
+	"cListBook.h"
+
+1776267276 source:d:\uit\coding\oop\assignments\ch4\bai05\clistbook.cpp
+	"cListBook.h"
+
+1776266437 d:\uit\coding\oop\assignments\ch4\bai05\clistbook.h
+	"cBook.h"
+	<vector>
+
+1776266646 d:\uit\coding\oop\assignments\ch4\bai05\cbook.h
+	<iostream>
+	<string>
+
+1776267320 source:d:\uit\coding\oop\assignments\ch4\bai05\cbook.cpp
+	"cBook.h"
+

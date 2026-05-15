@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1775741905 source:d:\uit\coding\oop\assignments\ch4\bai02\main.cpp
+	<iostream>
+	"arrPhanSo.h"
+
+1775740324 d:\uit\coding\oop\assignments\ch4\bai02\arrphanso.h
+	"PhanSo.h"
+
+1776148634 d:\uit\coding\oop\assignments\ch4\bai02\phanso.h
+	<iostream>
+	<numeric>
+	<cstdlib>
+	<ctime>
+	<cmath>
+

@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1775738537 source:d:\uit\coding\oop\assignments\ch4\bai1\carray.cpp
+	"cArray.h"
+
+1775738539 d:\uit\coding\oop\assignments\ch4\bai1\carray.h
+	<iostream>
+	<climits>
+	<cstdlib>
+	<ctime>
+
+1775738827 source:d:\uit\coding\oop\assignments\ch4\bai1\main.cpp
+	<iostream>
+	"cArray.h"
+
